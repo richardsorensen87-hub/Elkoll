@@ -1,11 +1,5 @@
 const CACHE = "elkoll-v1";
-const FILES = [
-  "./",
-  "./index.html",
-  "./manifest.webmanifest",
-  "./icon-192.png",
-  "./icon-512.png"
-];
+const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./spotforecast.js'];
 
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)));
