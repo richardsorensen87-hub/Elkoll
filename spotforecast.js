@@ -65,9 +65,9 @@
 
   function makeCards(container, base, unit, fieldId, valueDecimals = 2) {
     const cases = [
-      {label:'−10 %', factor:0.9},
+      {label:'−15 %', factor:0.85},
       {label:'Snitt', factor:1},
-      {label:'+10 %', factor:1.1}
+      {label:'+15 %', factor:1.15}
     ];
     const buttons = cases.map((scenario, i) => {
       const value = base * scenario.factor;
