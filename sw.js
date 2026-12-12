@@ -1,4 +1,4 @@
-const CACHE = "elkoll-v5";
+const CACHE = "elkoll-v6";
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./spotforecast.js'];
 
 self.addEventListener("install", event => {
