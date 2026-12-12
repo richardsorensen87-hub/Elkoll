@@ -19,7 +19,7 @@
     </div>
     <p id="spotFetchStatus" style="font-size:12px;line-height:1.45;color:#65756c;margin:9px 0"></p>
     <div id="spotScenarioCards" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px"></div>
-    <p style="font-size:10px;color:#829087;line-height:1.4;margin:8px 0 0">Välj −10 %, snittet eller +10 % av månadens publicerade snitt hittills. Valet används som prognos för hela månaden. Spotpris utan moms, skatt och påslag. Källa: <a href="https://elprisersverige.nu/">Elpriser Sverige</a>.</p>
+    <p style="font-size:10px;color:#829087;line-height:1.4;margin:8px 0 0">Välj −15 %, snittet eller +15 % av månadens publicerade snitt hittills. Valet används som prognos för hela månaden. Spotpris utan moms, skatt och påslag. Källa: <a href="https://elprisersverige.nu/">Elpriser Sverige</a>.</p>
     <hr style="border:0;border-top:1px solid #e1ece4;margin:16px 0">
     <h3 style="font-size:15px;margin:0 0 8px">Förbrukningsprognos</h3>
     <label for="consumptionBase" style="display:block;font-size:12px;margin-bottom:5px">Förbrukning hittills denna månad (kWh)</label>
